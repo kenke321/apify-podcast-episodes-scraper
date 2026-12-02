@@ -1,0 +1,32 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Podcast Episodes Overview",
+      "transformation": {
+        "fields": [
+          "podcastName",
+          "episodeTitle",
+          "author",
+          "duration",
+          "pubDate",
+          "audioUrl",
+          "episodeUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "podcastName": { "label": "Podcast", "format": "text" },
+          "episodeTitle": { "label": "Episode Title", "format": "text" },
+          "author": { "label": "Host / Author", "format": "text" },
+          "duration": { "label": "Duration", "format": "text" },
+          "pubDate": { "label": "Published", "format": "text" },
+          "audioUrl": { "label": "Audio URL", "format": "link" },
+          "episodeUrl": { "label": "Episode Link", "format": "link" }
+        }
+      }
+    }
+  }
+}

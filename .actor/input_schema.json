@@ -1,0 +1,45 @@
+{
+  "title": "Apple Podcasts & RSS Episodes Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchQueries": {
+      "title": "Podcast Search Keywords",
+      "type": "array",
+      "description": "Keywords to search Apple Podcasts directory (e.g., 'AI agents', 'SaaS founder', 'crypto').",
+      "editor": "stringList",
+      "default": ["AI agents"],
+      "prefill": ["AI agents"]
+    },
+    "rssFeedUrls": {
+      "title": "Direct RSS Feed URLs (Optional)",
+      "type": "array",
+      "description": "Optional direct podcast RSS feed URLs to scrape episodes directly without searching.",
+      "editor": "stringList",
+      "default": []
+    },
+    "country": {
+      "title": "Apple Store Country Code",
+      "type": "string",
+      "description": "Two-letter country code for Apple Podcasts search (e.g., 'us', 'gb', 'cn', 'jp').",
+      "editor": "textfield",
+      "default": "us"
+    },
+    "maxPodcastsPerQuery": {
+      "title": "Max Podcasts per Keyword",
+      "type": "integer",
+      "description": "How many top matching podcasts to expand per keyword.",
+      "default": 3,
+      "minimum": 1,
+      "maximum": 50
+    },
+    "maxEpisodesPerPodcast": {
+      "title": "Max Episodes per Podcast",
+      "type": "integer",
+      "description": "Maximum number of latest episodes to extract from each podcast's RSS feed.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 500
+    }
+  }
+}

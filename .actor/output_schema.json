@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Apple Podcasts & RSS Episodes Output",
+  "properties": {
+    "episodes": {
+      "type": "string",
+      "title": "Scraped Podcast Episodes",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

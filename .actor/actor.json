@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "podcast-episodes-scraper",
+  "title": "Apple Podcasts & RSS Episodes Scraper",
+  "description": "Search Apple Podcasts by keyword or direct RSS feed URL. Extract podcast metadata, all episode details, direct MP3/M4A audio URLs, durations, transcript links, and clean AI/RAG-ready show notes.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}
